@@ -8,6 +8,7 @@ import './App.css'
 import MuiNav from './components/MuiNav'
 import Hero from './components/Hero.jsx';
 import Crafted from './components/Crafted.jsx';
+import WhyUs from './components/WhyUS.jsx';
 
 function App() {
   const [count, setCount] = useState(0)
@@ -17,6 +18,7 @@ function App() {
       <MuiNav />
       <Hero />
       <Crafted />
+      <WhyUs />
     </>
   )
 }
