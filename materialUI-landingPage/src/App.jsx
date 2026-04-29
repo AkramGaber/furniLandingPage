@@ -7,6 +7,7 @@ import heroImg from './assets/hero.png'
 import './App.css'
 import MuiNav from './components/MuiNav'
 import Hero from './components/Hero.jsx';
+import Crafted from './components/Crafted.jsx';
 
 function App() {
   const [count, setCount] = useState(0)
@@ -15,6 +16,7 @@ function App() {
     <>
       <MuiNav />
       <Hero />
+      <Crafted />
     </>
   )
 }
