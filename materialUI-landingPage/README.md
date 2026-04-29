@@ -2,9 +2,6 @@
 
 A modern, responsive furniture e-commerce landing page built with **React**, **Material UI (MUI)**, and **Vite**. Designed to showcase furniture products with a clean, professional UI.
 
-## 🔗 Live Demo
-
-
 
 ---
 
