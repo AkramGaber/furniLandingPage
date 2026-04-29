@@ -1,18 +1,105 @@
-# React + Vite
+# 🛋️ Furni — Furniture Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive furniture e-commerce landing page built with **React**, **Material UI (MUI)**, and **Vite**. Designed to showcase furniture products with a clean, professional UI.
 
-Currently, two official plugins are available:
+## 🔗 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+---
 
-Note: This will impact Vite dev & build performances.
+## 📸 Preview
 
-## Expanding the ESLint configuration
+<img width="1905" height="912" alt="image" src="https://github.com/user-attachments/assets/e34086e3-c3aa-465f-b48e-fea902bd8a09" />
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+---
+
+## ✨ Features
+
+- **Navbar** — 
+- **Hero** — 
+- **Crafted Products** —
+- **Why choose us** —
+- **Help section** —
+- **Samples** —
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| [React](https://react.dev/) | UI component library |
+| [Material UI (MUI)](https://mui.com/) | Design system & pre-built components |
+| [Vite](https://vitejs.dev/) | Build tool & dev server |
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+Make sure you have the following installed:
+
+- [Node.js](https://nodejs.org/) (v16 or higher)
+- npm or yarn
+
+### Installation
+
+1. **Clone the repository**
+
+```bash
+git clone https://github.com/AkramGaber/furniLandingPage.git
+cd furniLandingPage/materialUI-landingPage
+```
+
+2. **Install dependencies**
+
+```bash
+npm install
+```
+
+3. **Start the development server**
+
+```bash
+npm run dev
+```
+
+4. **Open in browser**
+
+```
+http://localhost:5173
+```
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+The output will be in the `dist/` folder, ready to deploy.
+
+---
+
+## 📁 Project Structure
+
+```
+materialUI-landingPage/
+├── public/             # Static assets
+├── src/
+│   ├── components/     # Reusable UI components (Navbar, Hero, Crafted, WhyUS, Help, Samples.)
+│   ├── App.jsx         # Root component
+│   └── main.jsx        # Entry point
+├── index.html
+├── vite.config.js
+└── package.json
+```
+
+---
+
+
+## 👤 Author
+
+**Akram Gaber**
+
+- GitHub: [@AkramGaber](https://github.com/AkramGaber)
